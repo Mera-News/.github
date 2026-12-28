@@ -73,7 +73,7 @@ You can help without writing code. Start with the [contributing guide](https://g
 
 ## Support and community
 
-Readers talk in [r/MeraNews](https://www.reddit.com/r/MeraNews/). Questions about the code or a pod go to [Discussions](https://github.com/orgs/Mera-News/discussions). For anything private, email contact@mera.news.
+Readers talk in [r/MeraNews](https://www.reddit.com/r/MeraNews/). Questions about the code or a pod go to [Discussions](https://github.com/Mera-News/.github/discussions). For anything private, email contact@mera.news.
 
 ## Follow Mera News
 
