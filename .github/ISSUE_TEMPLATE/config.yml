@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions
+    url: https://github.com/orgs/Mera-News/discussions
+    about: Ask in Discussions. Issues are for bugs and changes.
+  - name: Security vulnerability
+    url: https://github.com/Mera-News/.github/blob/main/SECURITY.md
+    about: Report it privately, not in an issue.

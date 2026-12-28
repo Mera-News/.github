@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a problem you can reproduce
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do **not** report security vulnerabilities here. Email contact@mera.news instead.
+        Remove personal data from logs and screenshots.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: A release, a commit, or the output of `mera-news status`.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system or device
+      placeholder: e.g. macOS, Windows, Linux, iPhone, Android
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Logs or screenshots.
